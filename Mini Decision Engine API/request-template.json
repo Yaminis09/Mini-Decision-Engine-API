@@ -1,0 +1,34 @@
+// Req 1
+{
+  "user_id": "user_123",
+  "attributes": {
+    "age": 29,
+    "nationality": "Indian",
+    "days": 1200,
+    "income": 150000,
+    "kyc_verification": true
+  }
+}
+
+// Req 2
+{
+  "user_id": "user_123",
+  "attributes": {
+    "age": 29,
+    "nationality": "American",
+    "days": 1200,
+    "income": 150000,
+    "kyc_verification": true
+  }
+}
+// Req 3
+{
+  "user_id": "user_1244",
+  "attributes": {
+    "age": 29,
+    "nationality": "Indian",
+    "days": 30,
+    "income": 150000,
+    "kyc_verification": true
+  }
+}
